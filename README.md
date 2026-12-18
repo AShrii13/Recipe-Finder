@@ -64,8 +64,8 @@ RecipeFinder_Dummy_Project/
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repository-url>
-   cd RecipeFinder_Dummy_Project
+   git clone https://github.com/AShrii13/Recipe-Finder.git
+   cd Recipe-Finder
    ```
 
 2. **Install dependencies**
